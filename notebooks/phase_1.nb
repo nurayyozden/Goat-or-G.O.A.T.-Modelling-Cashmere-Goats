@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       154,          7]
-NotebookDataLength[    391754,       7186]
-NotebookOptionsPosition[    387659,       7118]
-NotebookOutlinePosition[    388105,       7136]
-CellTagsIndexPosition[    388062,       7133]
+NotebookDataLength[    391747,       7186]
+NotebookOptionsPosition[    387657,       7118]
+NotebookOutlinePosition[    388103,       7136]
+CellTagsIndexPosition[    388060,       7133]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -23,7 +23,7 @@ Cell[CellGroupData[{
 Cell["\<\
 Phase 1: Logistic Model
 \
-\>", "Section",
+\>", "Title",
  CellChangeTimes->{{4.0050391600292664`*^9, 4.005039169402914*^9}, {
   4.0050399595503893`*^9, 
   4.005039959944559*^9}},ExpressionUUID->"81aee106-e3de-4ba2-af68-\
@@ -7136,56 +7136,56 @@ CellTagsIndex->{}
 (*NotebookFileOutline
 Notebook[{
 Cell[CellGroupData[{
-Cell[576, 22, 230, 7, 103, "Section",ExpressionUUID->"81aee106-e3de-4ba2-af68-88b2ced0e647"],
-Cell[809, 31, 195, 4, 33, "Text",ExpressionUUID->"237abf4f-9031-4dd3-ae8c-94309dbe1d7c"],
-Cell[1007, 37, 384, 6, 29, "Input",ExpressionUUID->"beaaff37-3983-4a07-92bd-85c4e963c51d"],
-Cell[1394, 45, 390, 7, 29, "Input",ExpressionUUID->"1927ecc9-8e2d-427a-bf50-fa28af45c702"],
-Cell[1787, 54, 558, 10, 55, "Text",ExpressionUUID->"85e58054-d1e8-4280-84bc-93b7957c46b3"],
-Cell[2348, 66, 271, 7, 29, "Input",ExpressionUUID->"b69abdd6-65c8-4134-9479-0333fac6032b"],
-Cell[2622, 75, 573, 15, 29, "Input",ExpressionUUID->"9db13eec-6f4a-4fea-910c-e5544b5298ed"],
+Cell[576, 22, 228, 7, 157, "Title",ExpressionUUID->"81aee106-e3de-4ba2-af68-88b2ced0e647"],
+Cell[807, 31, 195, 4, 33, "Text",ExpressionUUID->"237abf4f-9031-4dd3-ae8c-94309dbe1d7c"],
+Cell[1005, 37, 384, 6, 29, "Input",ExpressionUUID->"beaaff37-3983-4a07-92bd-85c4e963c51d"],
+Cell[1392, 45, 390, 7, 29, "Input",ExpressionUUID->"1927ecc9-8e2d-427a-bf50-fa28af45c702"],
+Cell[1785, 54, 558, 10, 55, "Text",ExpressionUUID->"85e58054-d1e8-4280-84bc-93b7957c46b3"],
+Cell[2346, 66, 271, 7, 29, "Input",ExpressionUUID->"b69abdd6-65c8-4134-9479-0333fac6032b"],
+Cell[2620, 75, 573, 15, 29, "Input",ExpressionUUID->"9db13eec-6f4a-4fea-910c-e5544b5298ed"],
 Cell[CellGroupData[{
-Cell[3220, 94, 930, 23, 29, "Input",ExpressionUUID->"654038af-4833-4e10-b429-95e7ec39a49e"],
-Cell[4153, 119, 172, 2, 33, "Output",ExpressionUUID->"3e5b1769-17e9-4f0f-bcce-786b86b949f6"]
+Cell[3218, 94, 930, 23, 29, "Input",ExpressionUUID->"654038af-4833-4e10-b429-95e7ec39a49e"],
+Cell[4151, 119, 172, 2, 33, "Output",ExpressionUUID->"3e5b1769-17e9-4f0f-bcce-786b86b949f6"]
 }, Open  ]],
-Cell[4340, 124, 168, 3, 33, "Text",ExpressionUUID->"ee24c2e3-f1b1-41f9-a3a2-bdf5e4d6646c"],
+Cell[4338, 124, 168, 3, 33, "Text",ExpressionUUID->"ee24c2e3-f1b1-41f9-a3a2-bdf5e4d6646c"],
 Cell[CellGroupData[{
-Cell[4533, 131, 474, 11, 49, "Input",ExpressionUUID->"bb56b895-7ffb-4c27-b5bf-ee94be74da31"],
-Cell[5010, 144, 418, 10, 33, "Output",ExpressionUUID->"92689b7c-3d96-48f7-9975-3e1e04bf12a9"]
+Cell[4531, 131, 474, 11, 49, "Input",ExpressionUUID->"bb56b895-7ffb-4c27-b5bf-ee94be74da31"],
+Cell[5008, 144, 418, 10, 33, "Output",ExpressionUUID->"92689b7c-3d96-48f7-9975-3e1e04bf12a9"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[5465, 159, 686, 17, 29, "Input",ExpressionUUID->"2ef8477d-2bf6-4f1c-8cbb-01f11dd4c202"],
-Cell[6154, 178, 377, 9, 33, "Output",ExpressionUUID->"5f75fbc6-1f64-490e-9294-05fa11621dec"]
+Cell[5463, 159, 686, 17, 29, "Input",ExpressionUUID->"2ef8477d-2bf6-4f1c-8cbb-01f11dd4c202"],
+Cell[6152, 178, 377, 9, 33, "Output",ExpressionUUID->"5f75fbc6-1f64-490e-9294-05fa11621dec"]
 }, Open  ]],
-Cell[6546, 190, 262, 4, 33, "Text",ExpressionUUID->"5c74cbc2-fb88-4d38-926e-a9f8db83c73a"],
-Cell[6811, 196, 3206, 81, 254, "Input",ExpressionUUID->"20533554-51eb-4625-9d3d-fadb67af4dac"],
+Cell[6544, 190, 262, 4, 33, "Text",ExpressionUUID->"5c74cbc2-fb88-4d38-926e-a9f8db83c73a"],
+Cell[6809, 196, 3206, 81, 254, "Input",ExpressionUUID->"20533554-51eb-4625-9d3d-fadb67af4dac"],
 Cell[CellGroupData[{
-Cell[10042, 281, 246, 3, 29, "Input",ExpressionUUID->"0525d6bc-f800-43c4-adeb-123aee3ef62f"],
-Cell[10291, 286, 23959, 456, 309, "Output",ExpressionUUID->"4b80b198-9fa1-4e4b-bec8-50c1f2bf92b0"]
+Cell[10040, 281, 246, 3, 29, "Input",ExpressionUUID->"0525d6bc-f800-43c4-adeb-123aee3ef62f"],
+Cell[10289, 286, 23959, 456, 309, "Output",ExpressionUUID->"4b80b198-9fa1-4e4b-bec8-50c1f2bf92b0"]
 }, Open  ]],
-Cell[34265, 745, 351, 7, 29, "Input",ExpressionUUID->"9c392a83-72a8-4bcb-8b5c-5dc3906b4b56"],
-Cell[34619, 754, 299, 7, 33, "Text",ExpressionUUID->"9f93206a-80d7-44c6-975d-a1b3a8b057a9"],
-Cell[34921, 763, 467, 10, 49, "Input",ExpressionUUID->"2f209fd2-330c-45fb-b153-476d1477524f"],
-Cell[35391, 775, 2709, 69, 233, "Input",ExpressionUUID->"19f8a078-115c-46d0-ba78-3e296574c059"],
+Cell[34263, 745, 351, 7, 70, "Input",ExpressionUUID->"9c392a83-72a8-4bcb-8b5c-5dc3906b4b56"],
+Cell[34617, 754, 299, 7, 70, "Text",ExpressionUUID->"9f93206a-80d7-44c6-975d-a1b3a8b057a9"],
+Cell[34919, 763, 467, 10, 70, "Input",ExpressionUUID->"2f209fd2-330c-45fb-b153-476d1477524f"],
+Cell[35389, 775, 2709, 69, 70, "Input",ExpressionUUID->"19f8a078-115c-46d0-ba78-3e296574c059"],
 Cell[CellGroupData[{
-Cell[38125, 848, 247, 3, 29, "Input",ExpressionUUID->"56531f6d-406e-4101-a275-43b288543ad7"],
-Cell[38375, 853, 246063, 4355, 513, "Output",ExpressionUUID->"f80feb42-bd92-4a6b-9126-2190527477dc"]
+Cell[38123, 848, 247, 3, 70, "Input",ExpressionUUID->"56531f6d-406e-4101-a275-43b288543ad7"],
+Cell[38373, 853, 246063, 4355, 70, "Output",ExpressionUUID->"f80feb42-bd92-4a6b-9126-2190527477dc"]
 }, Open  ]],
-Cell[284453, 5211, 408, 12, 55, "Text",ExpressionUUID->"6aaf666b-3ce5-4dec-98e4-bf384b34a322"],
-Cell[284864, 5225, 564, 11, 49, "Input",ExpressionUUID->"70c4db54-490c-4bf8-971d-ff5d23b082f0"],
-Cell[285431, 5238, 510, 11, 29, "Input",ExpressionUUID->"30cdcc0d-528d-49bd-b23b-a2b511b16753"],
-Cell[285944, 5251, 738, 18, 29, "Input",ExpressionUUID->"7bed577c-cc55-4af8-b3c8-a37a1e2b5425"],
-Cell[286685, 5271, 372, 8, 29, "Input",ExpressionUUID->"067b2ae9-877d-4474-89fd-b22124941983"],
-Cell[287060, 5281, 702, 18, 29, "Input",ExpressionUUID->"49281e0e-9bfd-4e82-959f-efa943d6d602"],
-Cell[287765, 5301, 219, 4, 33, "Text",ExpressionUUID->"5998d657-7dd1-4f1f-9bde-c92023bf93da"],
+Cell[284451, 5211, 408, 12, 70, "Text",ExpressionUUID->"6aaf666b-3ce5-4dec-98e4-bf384b34a322"],
+Cell[284862, 5225, 564, 11, 70, "Input",ExpressionUUID->"70c4db54-490c-4bf8-971d-ff5d23b082f0"],
+Cell[285429, 5238, 510, 11, 70, "Input",ExpressionUUID->"30cdcc0d-528d-49bd-b23b-a2b511b16753"],
+Cell[285942, 5251, 738, 18, 70, "Input",ExpressionUUID->"7bed577c-cc55-4af8-b3c8-a37a1e2b5425"],
+Cell[286683, 5271, 372, 8, 70, "Input",ExpressionUUID->"067b2ae9-877d-4474-89fd-b22124941983"],
+Cell[287058, 5281, 702, 18, 70, "Input",ExpressionUUID->"49281e0e-9bfd-4e82-959f-efa943d6d602"],
+Cell[287763, 5301, 219, 4, 70, "Text",ExpressionUUID->"5998d657-7dd1-4f1f-9bde-c92023bf93da"],
 Cell[CellGroupData[{
-Cell[288009, 5309, 1037, 23, 90, "Input",ExpressionUUID->"17b5d24c-a1da-4148-9308-23470dcc5164"],
-Cell[289049, 5334, 911, 23, 98, "Output",ExpressionUUID->"fe6368aa-c79a-4174-b439-b23adf3365b5"]
+Cell[288007, 5309, 1037, 23, 70, "Input",ExpressionUUID->"17b5d24c-a1da-4148-9308-23470dcc5164"],
+Cell[289047, 5334, 911, 23, 70, "Output",ExpressionUUID->"fe6368aa-c79a-4174-b439-b23adf3365b5"]
 }, Open  ]],
-Cell[289975, 5360, 307, 5, 33, "Text",ExpressionUUID->"237fa550-41ce-4278-98c3-8d3641205d22"],
-Cell[290285, 5367, 2101, 50, 233, "Input",ExpressionUUID->"c09c0170-41fc-4808-920b-a9d59a7cc56b"],
+Cell[289973, 5360, 307, 5, 70, "Text",ExpressionUUID->"237fa550-41ce-4278-98c3-8d3641205d22"],
+Cell[290283, 5367, 2101, 50, 70, "Input",ExpressionUUID->"c09c0170-41fc-4808-920b-a9d59a7cc56b"],
 Cell[CellGroupData[{
-Cell[292411, 5421, 247, 3, 29, "Input",ExpressionUUID->"4329b00f-ba7c-4dd7-a34f-2289b1462965"],
-Cell[292661, 5426, 94970, 1688, 367, "Output",ExpressionUUID->"5bc4084b-3ead-434c-b3ac-ff251e53092b"]
+Cell[292409, 5421, 247, 3, 29, "Input",ExpressionUUID->"4329b00f-ba7c-4dd7-a34f-2289b1462965"],
+Cell[292659, 5426, 94970, 1688, 367, "Output",ExpressionUUID->"5bc4084b-3ead-434c-b3ac-ff251e53092b"]
 }, Open  ]]
 }, Open  ]]
 }
